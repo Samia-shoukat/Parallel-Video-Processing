@@ -1,0 +1,41 @@
+[theme]
+base = "light"
+primaryColor = "#6C57CE"
+backgroundColor = "#F8F6FD"
+secondaryBackgroundColor = "#F1EDFB"
+textColor = "#2E2A57"
+borderColor = "#E2DCF3"
+linkColor = "#6C57CE"
+codeTextColor = "#B65C28"
+codeBackgroundColor = "#F4F1FB"
+baseRadius = "12px"
+showWidgetBorder = true
+# Streamlit's named colours are softened to match.
+blueColor = "#6C57CE"
+blueBackgroundColor = "#EEE9FD"
+blueTextColor = "#4E3CA8"
+greenColor = "#23805F"
+greenBackgroundColor = "#E2F5EC"
+greenTextColor = "#1B6249"
+violetColor = "#7C68D9"
+orangeColor = "#B65C28"
+yellowColor = "#8F6B14"
+yellowBackgroundColor = "#FFF5DE"
+yellowTextColor = "#715409"
+redColor = "#C4475A"
+redBackgroundColor = "#FDE7EB"
+redTextColor = "#9C2F41"
+grayColor = "#6E6991"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 500
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
